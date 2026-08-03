@@ -1,15 +1,32 @@
-[
-  {
-    "id": 0,
-    "name": "Gulam Chor",
-    "slug": "gulam-chor",
-    "type": "game",
-    "summary": "Classic card game of odd jack where we get only one loser at the end instead of one winner.",
-    "feature_image": "/some.webp",
-    "tags": ["game", "godot", "cards"],
-    "source_url": "https://github.com/folktalesgaming/gulam-chor",
-    "live_url": "",
-    "has_case_study": true,
-    "order": 1
-  },
-]
+{
+  "data": [
+    {
+      "id": 0,
+      "name": "Gulam Chor",
+      "slug": "gulam-chor",
+      "type": "game",
+      "summary": "Classic card game of odd jack where we get only one loser at the end instead of one winner.",
+      "feature_image": "/some.webp",
+      "tags": ["game", "godot", "cards"],
+      "source_url": "https://github.com/folktalesgaming/gulam-chor",
+      "live_url": "",
+      "has_case_study": true,
+      "year": 2023,
+      "order": 1
+    },
+    {
+      "id": 1,
+      "name": "Thanka Digital",
+      "slug": "thanka-digital",
+      "type": "web",
+      "summary": "Portfolio website for IT company Thanka digital private limited.",
+      "feature_image": "/some.webp",
+      "tags": ["full-stack", "ui/ux", "next.js"],
+      "source_url": "https://github.com/alsongarbuja/thankadigital",
+      "live_url": "https://thankadigital.com",
+      "has_case_study": true,
+      "year": 2023,
+      "order": 2
+    }
+  ]
+}
