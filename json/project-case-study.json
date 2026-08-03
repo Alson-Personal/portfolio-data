@@ -1,0 +1,70 @@
+{
+  "gulam-chor": {
+    "total-span": 2,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "data": "Gulam Chor is the first ever 2d mobile game I launched back in 2023 using the `Godot` engine. It was a quick test to see if I can create a playable game and publish it in the `play store` or not. And it was a success, the game is a classic card game of `odd jack` where at the end of the game we have a loser instead of winner.",
+        "span": 2
+      },
+      {
+        "type": "image",
+        "data": "/case/gulam-chor-gameplay.png",
+        "span": 1
+      },
+      {
+        "type": "image",
+        "data": "/case/gulam-chor-design.png",
+        "span": 1
+      },
+      {
+        "type": "paragraph",
+        "data": "The game is simple with 4 players diving the 51 cards (leaving one jack) one by one with one player getting one less card than others. Then each player remove their pairs in the center face up after which the main game play begins. The first player will pick any one card from the player to the right and see if it have any pairs on their hands if yes they discard, if no they just keep it. Then the next player will do the same with player on the right until they are out of cards (at that point they are already safe). The remaining players will then continue to do the same until only 2 players with 3 cards remain. Finally the player who is left with the odd jack is the loser or Gulam Chor `(Jack the thief)`."
+      }
+    ]
+  },
+  "thanka-digital": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "untitled-time-waltz": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "balkashi-gurung": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "astronomical-picture-a-day": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "covid-news-api": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "beej": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "unmark": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "exchange-rate-site": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "exam-samaya": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "kaam-ai": {
+    "totalSpan": 2,
+    "blocks": []
+  },
+  "merge-doown": {
+    "totalSpan": 2,
+    "blocks": []
+  }
+}
