@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-data",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "serve": "json-server json/project-case-study.json -s ./assets/case -s ./assets/features --port 5000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.15.1",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "json-server": "1.0.0-beta.15"
+  }
+}
