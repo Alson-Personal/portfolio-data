@@ -1,10 +1,16 @@
 {
   "gulam-chor": {
     "total-span": 2,
+    "title": "Gulam Chor",
     "blocks": [
       {
+        "type": "image",
+        "data": "/features/gulam_chor_featured_graphics.avif",
+        "span": 2
+      },
+      {
         "type": "paragraph",
-        "data": "Gulam Chor is the first ever 2d mobile game I launched back in 2023 using the `Godot` engine. It was a quick test to see if I can create a playable game and publish it in the `play store` or not. And it was a success, the game is a classic card game of `odd jack` where at the end of the game we have a loser instead of winner.",
+        "data": "A simple 2D mobile card game made with `Godot engine` for the purpose of testing out the publish pipeline from Godot to play store. [Download and play](https://play.google.com/store/apps/details?id=org.folktalesgaming.gulamchor&hl=en)",
         "span": 2
       },
       {
@@ -19,17 +25,85 @@
       },
       {
         "type": "paragraph",
-        "data": "The game is simple with 4 players diving the 51 cards (leaving one jack) one by one with one player getting one less card than others. Then each player remove their pairs in the center face up after which the main game play begins. The first player will pick any one card from the player to the right and see if it have any pairs on their hands if yes they discard, if no they just keep it. Then the next player will do the same with player on the right until they are out of cards (at that point they are already safe). The remaining players will then continue to do the same until only 2 players with 3 cards remain. Finally the player who is left with the odd jack is the loser or Gulam Chor `(Jack the thief)`."
+        "data": "Two game modes with `classic odd jack` and `random odd card` to make the game play dynamic and refreshing.",
+        "span": 2
+      },
+      {
+        "type": "image",
+        "data": "/case/gulam-chor-gameplay.png",
+        "span": 1
+      },
+      {
+        "type": "image",
+        "data": "/case/gulam-chor-design.png",
+        "span": 1
+      },
+      {
+        "type": "paragraph",
+        "data": "Designed the whole UI elements from cards to board and buttons with some of the elements borrowed from [`kenny/assets`](https://kenney.nl/assets/emotes-pack)",
+        "span": 2
+      },
+      {
+        "type": "paragraph",
+        "data": "Still working on the updates of the game such as `better UI`, `multiplayer gameplay`, `card skins` and other perks.",
+        "span": 2
       }
     ]
   },
   "thanka-digital": {
     "totalSpan": 2,
-    "blocks": []
+    "blocks": [
+      {
+        "type": "paragraph",
+        "data": "Thanka digital is an IT company based in Nepal specializing in web development, app development, digital marketing and more.",
+        "span": 2
+      },
+      {
+        "type": "image",
+        "data": "/case/td-about.png",
+        "span": 1
+      },
+      {
+        "type": "image",
+        "data": "/case/td-blogs.png",
+        "span": 1
+      },
+      {
+        "type": "paragraph",
+        "data": "The website is based on `next.js framework` with `mongoDB` as the database.",
+        "span": 2
+      }
+    ]
   },
   "untitled-time-waltz": {
     "totalSpan": 2,
-    "blocks": []
+    "blocks": [
+      {
+        "type": "paragraph",
+        "data": "",
+        "span": 2
+      },
+      {
+        "type": "image",
+        "data": "/case/untitled-one.png",
+        "span": 1
+      },
+      {
+        "type": "image",
+        "data": "/case/untitled-two.png",
+        "span": 1
+      },
+      {
+        "type": "image",
+        "data": "/case/untitled-final.png",
+        "span": 2
+      },
+      {
+        "type": "paragraph",
+        "data": "",
+        "span": 2
+      }
+    ]
   },
   "balkashi-gurung": {
     "totalSpan": 2,
@@ -65,6 +139,22 @@
   },
   "merge-doown": {
     "totalSpan": 2,
-    "blocks": []
+    "blocks": [
+      {
+        "type": "paragraph",
+        "data": "Merge doown is a 2d math puzzle game I built initially for the `GMTK game Jam 2026`. I had 4 days to complete a game in a theme revealed only on the 1st hour of the 1st day. The theme was `Countdown`, with alot of ideas in my mind but limited time and going solo I decided to go with a puzzle based game inspired by the `2048` but instead of merging up the numbers we merge down.",
+        "span": 2
+      },
+      {
+        "type": "image",
+        "data": "",
+        "span": 1
+      },
+      {
+        "type": "image",
+        "data": "",
+        "span": 1
+      }
+    ]
   }
 }
