@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "serve": "json-server json/projects.json -s ./assets/case -s ./assets/features --port 9000"
+    "serve": "json-server json/projects.json -s ./json -s ./assets --port 9000"
   },
   "keywords": [],
   "author": "",

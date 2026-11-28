@@ -1,159 +1,345 @@
 {
   "gulam-chor": {
-    "total-span": 2,
-    "title": "Gulam Chor",
-    "blocks": [
+    "meta": {
+      "role": "Solo developer & designer",
+      "team": "Solo",
+      "status": "Live on Google Play"
+    },
+    "stack": ["Godot", "Android"],
+    "stats": [{ "label": "Game modes", "value": "2" }],
+    "sections": [
       {
-        "type": "image",
-        "data": "/features/gulam_chor_featured_graphics.avif",
-        "span": 2
+        "kind": "story",
+        "title": "The idea",
+        "body": [
+          "A simple 2D mobile card game made with `Godot engine` to test the publish pipeline from Godot to the Play Store.",
+          "A twist on the classic odd jack: you end up with one loser instead of one winner."
+        ]
       },
       {
-        "type": "paragraph",
-        "data": "A simple 2D mobile card game made with `Godot engine` for the purpose of testing out the publish pipeline from Godot to play store. [Download and play](https://play.google.com/store/apps/details?id=org.folktalesgaming.gulamchor&hl=en)",
-        "span": 2
+        "kind": "story",
+        "title": "Two game modes",
+        "body": [
+          "`Classic odd jack` and `random odd card` keep the gameplay dynamic and refreshing."
+        ],
+        "image": {
+          "src": "/case/gulam-chor-gameplay.png",
+          "alt": "Gulam Chor gameplay screen",
+          "caption": "Gameplay",
+          "ratio": "16/9"
+        },
+        "imagePosition": "right"
       },
       {
-        "type": "image",
-        "data": "/case/gulam-chor-gameplay.png",
-        "span": 1
+        "kind": "story",
+        "title": "Design",
+        "body": [
+          "Designed all UI elements, from cards to board and buttons, with some elements borrowed from [`kenney/assets`](https://kenney.nl/assets/emotes-pack)."
+        ],
+        "image": {
+          "src": "/case/gulam-chor-design.png",
+          "alt": "Gulam Chor card and board design",
+          "caption": "UI design",
+          "ratio": "16/9"
+        },
+        "imagePosition": "left"
       },
       {
-        "type": "image",
-        "data": "/case/gulam-chor-design.png",
-        "span": 1
-      },
-      {
-        "type": "paragraph",
-        "data": "Two game modes with `classic odd jack` and `random odd card` to make the game play dynamic and refreshing.",
-        "span": 2
-      },
-      {
-        "type": "image",
-        "data": "/case/gulam-chor-gameplay.png",
-        "span": 1
-      },
-      {
-        "type": "image",
-        "data": "/case/gulam-chor-design.png",
-        "span": 1
-      },
-      {
-        "type": "paragraph",
-        "data": "Designed the whole UI elements from cards to board and buttons with some of the elements borrowed from [`kenny/assets`](https://kenney.nl/assets/emotes-pack)",
-        "span": 2
-      },
-      {
-        "type": "paragraph",
-        "data": "Still working on the updates of the game such as `better UI`, `multiplayer gameplay`, `card skins` and other perks.",
-        "span": 2
+        "kind": "list",
+        "title": "What's next",
+        "items": [
+          "Better UI",
+          "Multiplayer gameplay",
+          "Card skins",
+          "Other perks"
+        ]
       }
     ]
   },
+
   "thanka-digital": {
-    "totalSpan": 2,
-    "blocks": [
+    "meta": {
+      "role": "Full stack developer & UI/UX",
+      "status": "Live"
+    },
+    "stack": ["Next.js", "MongoDB"],
+    "sections": [
       {
-        "type": "paragraph",
-        "data": "Thanka digital is an IT company based in Nepal specializing in web development, app development, digital marketing and more.",
-        "span": 2
+        "kind": "story",
+        "title": "About the company",
+        "body": [
+          "Thanka Digital is an IT company based in Nepal specializing in web development, app development, digital marketing and more.",
+          "This is the company's portfolio website, built to present its services and work."
+        ]
       },
       {
-        "type": "image",
-        "data": "/case/td-about.png",
-        "span": 1
+        "kind": "gallery",
+        "title": "Pages",
+        "images": [
+          {
+            "src": "/case/td-about.png",
+            "alt": "Thanka Digital about page",
+            "caption": "About page",
+            "ratio": "16/9"
+          },
+          {
+            "src": "/case/td-blogs.png",
+            "alt": "Thanka Digital blogs page",
+            "caption": "Blogs page",
+            "ratio": "16/9"
+          }
+        ],
+        "columns": 2
       },
       {
-        "type": "image",
-        "data": "/case/td-blogs.png",
-        "span": 1
-      },
-      {
-        "type": "paragraph",
-        "data": "The website is based on `next.js framework` with `mongoDB` as the database.",
-        "span": 2
+        "kind": "story",
+        "title": "Tech",
+        "body": [
+          "The website is built with the `Next.js` framework and uses `MongoDB` as the database."
+        ]
       }
     ]
   },
+
   "untitled-time-waltz": {
-    "totalSpan": 2,
-    "blocks": [
+    "meta": {
+      "role": "Game developer",
+      "team": "Solo",
+      "status": "Game jam entry"
+    },
+    "stack": ["Godot", "Kenney assets"],
+    "sections": [
       {
-        "type": "paragraph",
-        "data": "",
-        "span": 2
+        "kind": "story",
+        "title": "The game",
+        "body": [
+          "A simple pixel 2D top-down desktop puzzle game, made as a submission for `SEMO Game Jam 2026` using the Godot game engine and assets from [`kenney`](https://kenney.nl/assets)."
+        ]
       },
       {
-        "type": "image",
-        "data": "/case/untitled-one.png",
-        "span": 1
-      },
-      {
-        "type": "image",
-        "data": "/case/untitled-two.png",
-        "span": 1
-      },
-      {
-        "type": "image",
-        "data": "/case/untitled-final.png",
-        "span": 2
-      },
-      {
-        "type": "paragraph",
-        "data": "",
-        "span": 2
+        "kind": "gallery",
+        "title": "Screenshots",
+        "images": [
+          {
+            "src": "/case/untitled-one.png",
+            "alt": "Untitled gameplay screenshot one",
+            "caption": "Gameplay 01",
+            "ratio": "16/9"
+          },
+          {
+            "src": "/case/untitled-two.png",
+            "alt": "Untitled gameplay screenshot two",
+            "caption": "Gameplay 02",
+            "ratio": "16/9"
+          },
+          {
+            "src": "/case/untitled-final.png",
+            "alt": "Untitled final level screenshot",
+            "caption": "Final level",
+            "ratio": "16/9"
+          }
+        ],
+        "columns": 3
       }
     ]
   },
+
   "balkashi-gurung": {
-    "totalSpan": 2,
-    "blocks": []
+    "meta": {
+      "role": "UI/UX, logo & frontend developer",
+      "status": "Live"
+    },
+    "stack": ["React"],
+    "sections": [
+      {
+        "kind": "story",
+        "title": "The project",
+        "body": [
+          "A personal portfolio website for Ms. Bal Kashi Gurung, a renowned singer and golf player in Nepal."
+        ]
+      },
+      {
+        "kind": "list",
+        "title": "What I worked on",
+        "items": [
+          "UI/UX design of the website",
+          "Logo design",
+          "Frontend development with `React`"
+        ]
+      }
+    ]
   },
-  "astronomical-picture-a-day": {
-    "totalSpan": 2,
-    "blocks": []
-  },
+
   "covid-news-api": {
-    "totalSpan": 2,
-    "blocks": []
+    "meta": {
+      "role": "Backend developer",
+      "team": "Solo",
+      "status": "Published on RapidAPI"
+    },
+    "stack": ["Node.js", "Express", "TypeScript"],
+    "sections": [
+      {
+        "kind": "story",
+        "title": "The idea",
+        "body": [
+          "An API that provides covid news from different sources around the world, so developers can pull it into their own apps from a single endpoint.",
+          "Built with `Node.js` and `Express`, written in `TypeScript`, and published on [RapidAPI](https://rapidapi.com/magar33alson/api/covid-news5)."
+        ]
+      },
+      {
+        "kind": "list",
+        "title": "Highlights",
+        "items": [
+          "Aggregates news from multiple sources",
+          "Typed codebase with `TypeScript`",
+          "Available as a public API on RapidAPI"
+        ]
+      }
+    ]
   },
+
   "beej": {
-    "totalSpan": 2,
-    "blocks": []
+    "meta": {
+      "role": "Developer",
+      "status": "Open source"
+    },
+    "stack": ["React", "Next.js", "TypeScript", "npm"],
+    "sections": [
+      {
+        "kind": "story",
+        "title": "The idea",
+        "body": [
+          "A flexible starter template for `React` and `Next.js` projects, with the common setup already done so you can start building right away.",
+          "Everything is customizable, so you keep only what your project needs."
+        ]
+      },
+      {
+        "kind": "features",
+        "title": "What's included",
+        "items": [
+          {
+            "title": "UI libraries",
+            "description": "Pre-configured `TailwindCSS`, `Chakra UI` and `Mantine`."
+          },
+          {
+            "title": "State management",
+            "description": "Ready-to-use `Redux` and `Jotai` setups."
+          },
+          {
+            "title": "API handling",
+            "description": "A ready structure for talking to backend APIs."
+          },
+          {
+            "title": "Monorepo",
+            "description": "Maintained as a monorepo with [documentation](https://thanka-digital.github.io/beej-monorepo/)."
+          }
+        ]
+      }
+    ]
   },
-  "unmark": {
-    "totalSpan": 2,
-    "blocks": []
-  },
-  "exchange-rate-site": {
-    "totalSpan": 2,
-    "blocks": []
-  },
+
   "exam-samaya": {
-    "totalSpan": 2,
-    "blocks": []
+    "meta": {
+      "role": "Full stack developer",
+      "team": "In-house at Thanka Digital",
+      "status": "Live"
+    },
+    "stack": ["React", "Node.js", "Flutter"],
+    "sections": [
+      {
+        "kind": "story",
+        "title": "The idea",
+        "body": [
+          "An MCQ based exam preparation application for web and mobile, built as an in-house project at Thanka Digital."
+        ]
+      },
+      {
+        "kind": "features",
+        "title": "Platforms",
+        "items": [
+          {
+            "title": "Web",
+            "description": "Built with `React`, backed by a `Node.js` API."
+          },
+          {
+            "title": "Mobile",
+            "description": "Built with `Flutter` so students can practice on their phones."
+          }
+        ]
+      }
+    ]
   },
+
   "kaam-ai": {
-    "totalSpan": 2,
-    "blocks": []
+    "meta": {
+      "role": "Full stack & cloud developer",
+      "status": "Completed"
+    },
+    "stack": ["AWS", "CI/CD", "Full stack"],
+    "sections": [
+      {
+        "kind": "story",
+        "title": "The problem",
+        "body": [
+          "Recruiters spend a lot of time screening resumes by hand. KaamAI is a cloud-based artificial intelligence system that automates resume screening and candidate ranking for recruitment organizations."
+        ]
+      },
+      {
+        "kind": "features",
+        "title": "Key parts",
+        "items": [
+          {
+            "title": "Resume screening",
+            "description": "Automatically reads and screens incoming resumes."
+          },
+          {
+            "title": "Candidate ranking",
+            "description": "Ranks candidates so recruiters can focus on the best matches first."
+          },
+          {
+            "title": "Cloud deployment",
+            "description": "Hosted on `AWS` for scalability."
+          },
+          {
+            "title": "CI/CD",
+            "description": "Automated build and deploy pipeline for fast, safe releases."
+          }
+        ]
+      },
+      {
+        "kind": "story",
+        "title": "Source",
+        "body": [
+          "The full code is on [GitHub](https://github.com/alsongarbuja/cloud-based-ai-resume-screening)."
+        ]
+      }
+    ]
   },
+
   "merge-doown": {
-    "totalSpan": 2,
-    "blocks": [
+    "meta": {
+      "role": "Game developer",
+      "timeline": "4 days",
+      "team": "Solo",
+      "status": "Game jam entry"
+    },
+    "stack": ["Godot"],
+    "stats": [{ "label": "Days to build", "value": "4" }],
+    "sections": [
       {
-        "type": "paragraph",
-        "data": "Merge doown is a 2d math puzzle game I built initially for the `GMTK game Jam 2026`. I had 4 days to complete a game in a theme revealed only on the 1st hour of the 1st day. The theme was `Countdown`, with alot of ideas in my mind but limited time and going solo I decided to go with a puzzle based game inspired by the `2048` but instead of merging up the numbers we merge down.",
-        "span": 2
+        "kind": "story",
+        "title": "The jam",
+        "body": [
+          "Merge Doown is a 2D math puzzle game I built for the `GMTK Game Jam 2026`. I had 4 days to complete a game around a theme that was revealed in the first hour of the first day.",
+          "The theme was `Countdown`. With a lot of ideas in mind but limited time, and going solo, I decided on a puzzle game."
+        ]
       },
       {
-        "type": "image",
-        "data": "",
-        "span": 1
-      },
-      {
-        "type": "image",
-        "data": "",
-        "span": 1
+        "kind": "story",
+        "title": "The idea",
+        "body": [
+          "The game is inspired by `2048`, but instead of merging numbers up, you merge them down."
+        ]
       }
     ]
   }
